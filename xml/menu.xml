@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<menu>
+
+<item>
+<name>Special Bibingka</name>
+<price>110</price>
+<description>Soft rice cake topped with cheese and salted egg.</description>
+<category>Bibingka</category>
+<availability>available</availability>
+<image>images/bibingka.jpg</image>
+<addons>
+<addon>
+<label>Muscovado (1 scoop)</label>
+<price>5</price>
+</addon>
+<addon>
+<label>Cheese (1 slice)</label>
+<price>10</price>
+</addon>
+<addon>
+<label>Salted Egg (half)</label>
+<price>20</price>
+</addon>
+</addons>
+</item>
+
+<item>
+<name>Puto Bumbong</name>
+<price>60</price>
+<description>Classic purple rice delicacy with grated coconut and sugar.</description>
+<category>Puto Bumbong</category>
+<availability>available</availability>
+<image>images/putobumbong.jpg</image>
+</item>
+
+<item>
+<name>Overload Putobumbong</name>
+<price>85</price>
+<description>Classic puto bumbong with extra coconut, muscovado sugar, and rich toppings.</description>
+<category>Puto Bumbong</category>
+<availability>available</availability>
+<image>images/overload-putobumbong.png</image>
+</item>
+
+</menu>

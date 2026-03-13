@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<orders>
+  <order>
+    <id>ORD-69b38c6e3a2ab</id>
+    <customerName>tester2</customerName>
+    <customerEmail>tester2@gmail.com</customerEmail>
+    <status>completed</status>
+    <createdAt>2026-03-13T04:02:54+00:00</createdAt>
+    <items>
+      <item>
+        <name>Special Bibingka</name>
+        <basePrice>110</basePrice>
+        <price>145</price>
+        <addons>
+          <addon>
+            <label>Muscovado (1 scoop)</label>
+            <price>5</price>
+          </addon>
+          <addon>
+            <label>Cheese (1 slice)</label>
+            <price>10</price>
+          </addon>
+          <addon>
+            <label>Salted Egg (half)</label>
+            <price>20</price>
+          </addon>
+        </addons>
+      </item>
+    </items>
+    <total>145</total>
+  </order>
+<order><id>ORD-69b3948913717</id><customerName>tester2</customerName><customerEmail>tester2@gmail.com</customerEmail><status>completed</status><createdAt>2026-03-13T04:37:29+00:00</createdAt><items><item><name>Puto Bumbong</name><basePrice>60</basePrice><price>60</price><addons/></item></items><total>60</total></order><order><id>ORD-69b396840e1c8</id><customerName>admin</customerName><customerEmail>admin@gmail.com</customerEmail><status>completed</status><createdAt>2026-03-13T04:45:56+00:00</createdAt><items><item><name>Puto Bumbong</name><basePrice>60</basePrice><price>60</price><quantity>1</quantity><image>images/putobumbong.jpg</image><addons/></item></items><total>60</total></order><order><id>ORD-69b397ce8a34d</id><customerName>tester2</customerName><customerEmail>tester2@gmail.com</customerEmail><status>active</status><createdAt>2026-03-13T04:51:26+00:00</createdAt><items><item><name>Puto Bumbong</name><basePrice>60</basePrice><price>60</price><quantity>1</quantity><image>images/putobumbong.jpg</image><addons/></item></items><total>60</total></order></orders>

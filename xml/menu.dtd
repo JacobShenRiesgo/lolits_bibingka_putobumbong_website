@@ -1,0 +1,13 @@
+<!ELEMENT menu (item+)>
+
+<!ELEMENT item (name,price,description,category,availability,image,addons?)>
+
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
+<!ELEMENT description (#PCDATA)>
+<!ELEMENT category (#PCDATA)>
+<!ELEMENT availability (#PCDATA)>
+<!ELEMENT image (#PCDATA)>
+<!ELEMENT addons (addon+)>
+<!ELEMENT addon (label,price)>
+<!ELEMENT label (#PCDATA)>

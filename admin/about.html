@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin About Us</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<header>
+<img src="../images/store.png" width="100" height="100">
+<nav>
+<a href="../index.html">Home</a>
+<a href="inventory.html">Manage Inventory</a>
+<a href="orders.html">Manage Orders</a>
+<a href="about.html">Manage About Us</a>
+<a href="accounts.html">Manage Accounts</a>
+</nav>
+</header>
+
+<h1>Manage About Us</h1>
+
+<form id="aboutForm">
+<label>Intro Text</label>
+<input id="aboutIntro" type="text" required>
+
+<label>Visit Address</label>
+<input id="aboutVisitAddress" type="text" required>
+
+<label>Visit Link (Google Maps URL)</label>
+<input id="aboutVisitLink" type="url" required>
+
+<label>Phone</label>
+<input id="aboutPhone" type="text" required>
+
+<label>Email</label>
+<input id="aboutEmail" type="email" required>
+
+<label>Contact Image Path</label>
+<input id="aboutImagePath" type="text" required>
+
+<button type="submit">Save About Us</button>
+<p id="aboutMessage" class="formMessage" aria-live="polite"></p>
+</form>
+
+<script src="../js/admin.js"></script>
+
+</body>
+</html>
